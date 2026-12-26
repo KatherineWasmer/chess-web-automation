@@ -7,5 +7,5 @@ import usergames as ug
 
 driver = uc.Chrome()
 
-ug.find_chess_profile(driver, "hebeccararis")
+ug.find_chess_profile(driver, "ChessQueen")
 ug.check_all_games(driver)
